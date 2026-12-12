@@ -1,0 +1,1 @@
+{"name":"aquabi","version":"1.0.0","private":true,"description":"Monitoreo hídrico industrial - demostración","scripts":{"start":"node server.js","test":"node --test test.js"},"engines":{"node":">=22.13.0"}}
